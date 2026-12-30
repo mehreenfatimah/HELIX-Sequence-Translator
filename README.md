@@ -4,6 +4,8 @@
 
 HELIX is an educational bioinformatics web tool for validating nucleotide sequences, translating all six reading frames, detecting simple open reading frames (ORFs), and summarizing sequence composition.
 
+<img width="1713" height="890" alt="HELIX" src="https://github.com/user-attachments/assets/1c599f8f-6426-4089-bf9b-7ba84fe7664d" />
+
 ## What it does
 
 - accepts DNA, RNA, plain-text or FASTA input
