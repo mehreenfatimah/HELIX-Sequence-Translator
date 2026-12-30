@@ -85,4 +85,6 @@ HELIX originated as a university bioinformatics software project and was later r
 
 ## Skills demonstrated
 
-Python · Flask · sequence parsing · six-frame translation · reverse complement · ORF detection · FASTA · NCBI E-utilities · testing · refactoring
+Python · Flask · sequence parsing · six-frame translation · reverse complement · ORF detection · FASTA · NCBI E-utilities · testing · refactoring . 
+
+
