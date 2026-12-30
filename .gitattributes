@@ -1,0 +1,4 @@
+# Preserved history, not the current application
+archive/**          linguist-vendored
+examples/output/**  linguist-vendored
+docs/**             linguist-documentation
